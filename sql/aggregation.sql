@@ -52,3 +52,4 @@ ORDER BY total_customers DESC;
 --WHERE: filters rows before grouping 
 --Having: filters groups after aggregation
 --WHEN: Used in CASE to apply conditional logic
+--COUNT of a column Skips no value while Count(*) counts every row
